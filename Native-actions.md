@@ -11,7 +11,7 @@ This action has one required parameter which is "path" that represents the file 
 ### Keyboard
 An action for typing text on your keyboard. Based on pyautogui´s typewrite() function.
 
-**Requires: ** PyAutoGUI
+**Requires:** PyAutoGUI
 
 This action has one required parameter which is "text" that represents the text that you want to type on your keyboard. 
 
@@ -22,5 +22,7 @@ Example action code (with interval parameter set):
  `,"action": {"name": "keyboard", "text": "TEXT TO TYPE", "interval": 0}`
 
 Example action code (without interval parameter set):
+
+### More actions being added soon.
 
  `,"action": {"name": "keyboard", "text": "TEXT TO TYPE"}`
