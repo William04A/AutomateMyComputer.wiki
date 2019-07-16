@@ -24,3 +24,5 @@ Example action code (with interval parameter set):
 Example action code (without interval parameter set):
 
  `,"action": {"name": "keyboard", "text": "TEXT TO TYPE"}`
+
+### More actions being added soon.
